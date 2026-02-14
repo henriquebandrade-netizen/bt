@@ -1,0 +1,11 @@
+__pycache__/
+*.py[cod]
+.venv
+venv/
+.idea/
+.vscode/
+data/
+*.mp4
+*.avi
+*.model
+config/court_config.json
